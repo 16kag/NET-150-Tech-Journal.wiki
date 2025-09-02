@@ -1,1 +1,1 @@
-All labs and notes are linked on the side of the screen
+All labs and notes are linked on separate pages on the side of the screen.
