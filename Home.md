@@ -1,1 +1,1 @@
-Welcome to the NET-150-Tech-Journal wiki!
+All labs and notes are linked on the side of the screen
