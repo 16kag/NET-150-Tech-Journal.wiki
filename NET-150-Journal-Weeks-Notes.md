@@ -33,4 +33,6 @@ Ethernet Packets:
 MAC Spoofing:
 - bypass blocked ip address (like a restart, gets new ip address)
 
+9-5 --
+
 
