@@ -1,7 +1,7 @@
 Lab 5-1 --
 
 9-30 --
-In this lab I used CISCO Packet Tracer to set up a a network of multiple LANs. I had to figure out that from every port on a router everything that goes through it shares the same default gateway. Now that I know this I think future labs will go much smoother. I was able to ping PC0 from PC1 from different LANs. Then I added a sniffer between the switch and the router and watched the traffic go through the switch. and then I did the same thing with a hub instead of a switch. IN A REAL LIFE SCENARIO the sniffer would show more traffic from the hub rather than the switch because the hub captures everything everyone is doing.
+In this lab I used CISCO Packet Tracer to set up a a network of multiple LANs. I had to figure out that from every port on a router everything that goes through it shares the same default gateway. Now that I know this I think future labs will go much smoother. I was able to ping PC0 from PC1 from different LANs. Then I added a sniffer between the switch and the router and watched the traffic go through the switch. and then I did the same thing with a hub instead of a switch. IN A REAL LIFE SCENARIO the sniffer would show more traffic from the hub rather than the switch because the hub captures everything everyone is doing. ( in the lab the hub shows less traffic because its a simulation and there's no other requests or replies being sent
 
 
 <img width="908" height="667" alt="Screenshot 2025-09-26 145028" src="https://github.com/user-attachments/assets/8233bdd9-800a-4ef5-a1a4-bd016bc53fad" />
